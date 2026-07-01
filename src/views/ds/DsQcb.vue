@@ -210,7 +210,7 @@ const ensureProvinceGeo = async () => {
 const renderProvinceMap = (highlightOrg) => {
   if (!provinceData.value || !provinceGeoRegistered) return
   const pd = provinceData.value
-  const hCities = highlightOrg ? new Set(highlightOrg.cities.map(c => c.cityId)) : null
+  const hCities = highlightOrg ? new Set(highlightOrg.cityCenterIds || []) : null
 
   const cities = pd.cities.map(c => ({
     ...c,
