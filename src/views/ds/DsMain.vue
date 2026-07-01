@@ -9,6 +9,7 @@
       <nav class="hd-nav">
         <span class="nav-tab active">综合总览</span>
         <span class="nav-tab" @click="goTo('/ds/cockpit')">质控分布</span>
+        <span class="nav-tab" @click="goTo('/ds/qcb')">三级质控网络</span>
       </nav>
       <div class="hd-right">
         <span class="hd-clock">{{ clock }}</span>

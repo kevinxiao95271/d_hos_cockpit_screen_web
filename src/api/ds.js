@@ -42,3 +42,16 @@ export const fetchStatSummary = (taskId) =>
 
 export const fetchStatTrend = () =>
   http.get('/ds/stat/trend')
+
+// --- 三级质控网络 /ds/qcb ---
+export const fetchQcbProvince = () =>
+  http.get('/ds/qcb/province')
+
+export const fetchQcbCity = (cityId) =>
+  http.get(`/ds/qcb/city/${cityId}`)
+
+export const fetchQcbOrgs = () =>
+  http.get('/ds/qcb/orgs')
+
+export const fetchQcbOrg = (orgId) =>
+  http.get(`/ds/qcb/org/${orgId}`)
